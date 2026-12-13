@@ -1,4 +1,4 @@
- [![MasterHead]<img width="2688" height="1512" alt="Gemini_Generated_Image_lw1spvlw1spvlw1s" src="https://github.com/user-attachments/assets/80a3ed53-a14d-4244-87c8-0af8b9fa58f6" />
+<img width="2688" height="1512" alt="Gemini_Generated_Image_lw1spvlw1spvlw1s" src="https://github.com/user-attachments/assets/80a3ed53-a14d-4244-87c8-0af8b9fa58f6" />
 
 <h1 align="center">Hi 👋, I'm Beyza KARTAL</h1>
 <h3 align="center">A junior developer from Turkey, passionate about coding and exploring the world of artificial intelligence.</h3>
